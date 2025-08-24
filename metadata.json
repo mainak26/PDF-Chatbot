@@ -1,0 +1,5 @@
+{
+  "name": "DocuQuery AI",
+  "description": "An AI-powered web application that allows you to upload a PDF or provide text and ask questions about its content. The AI answers based solely on the provided document.",
+  "requestFramePermissions": []
+}
